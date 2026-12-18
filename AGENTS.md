@@ -11,10 +11,12 @@
 ## MCP Сільпо
 
 - Балабонуси в кошику завжди списувати повністю (`bonusRequested = bonusAvailable`), не питаючи.
-- Desktop / цей репозиторій: `.cursor/mcp.json`
-- **Cloud Agent цей сервер сам не підхоплює.** Його треба додати в [cursor.com/agents](https://cursor.com/agents) → MCP → HTTP URL `https://mcp.silpo.ua/mcp`, потім OAuth (телефон + OTP). Після логіну в цьому чаті з’являться tools `silpo_*`.
+- Локально сервер підключено в `.mcp.json`.
+- Хмарна сесія сама його не підхоплює: додай MCP-сервер з HTTP URL `https://mcp.silpo.ua/mcp` у налаштуваннях конекторів, потім OAuth (телефон + OTP). Після логіну з’являться tools `silpo_*`.
 
 ## Git
 
 - Коміти від імені `Denys Piven <pivden2000@gmail.com>`. Агент себе ніде не згадує: ні в авторі, ні в `Co-Authored-By`, ні в посиланнях на сесію, ні в тексті коміту.
-- Одразу в `master` і `git push origin master`. Без pull request і без feature-гілок (див. `.cursor/rules/git-workflow.mdc`).
+- Це особистий pet-проєкт: коміт і пуш одразу в `master` (`git push origin master`).
+- Ніколи не створювати pull request.
+- Ніколи не створювати feature-гілки, якщо про це прямо не попросили.
