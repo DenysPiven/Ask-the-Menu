@@ -25,7 +25,7 @@
 | `data/silpo.json` + `.md` | продуктова база Сільпо (grocery, ready-to-eat) |
 | `data/diet.json` + `.md` | профіль дієти (дім / заклади / заборони) |
 | [`data/diet_picks/`](data/diet_picks/README.md) | що брати — заклади + магазин |
-| `.cursor/mcp.json` | MCP **Сільпо** (`https://mcp.silpo.ua/mcp`) |
+| `.mcp.json` | MCP **Сільпо** (`https://mcp.silpo.ua/mcp`) |
 
 > **Сільпо** — окремий формат: `source: "silpo-mcp"`, `type: "grocery"`, поля `category/subcategory` замість `section/category`, `ready_to_eat: true` і `context.situation`. Дані отримано через [Silpo MCP](https://mcp.silpo.ua/mcp).
 
@@ -33,9 +33,9 @@
 
 ## Сільпо (MCP)
 
-Це продуктові, не цифрове меню кафе. У Cursor (десктоп) сервер уже прописаний у `.cursor/mcp.json`. Після OAuth на `auth.silpo.ua` агент бачить tools на кшталт `silpo_find_products_batch` і `silpo_add_or_update_cart_products`.
+Це продуктові, не цифрове меню кафе. Локально сервер уже прописаний у `.mcp.json`. Після OAuth на `auth.silpo.ua` агент бачить tools на кшталт `silpo_find_products_batch` і `silpo_add_or_update_cart_products`.
 
-**Cloud Agent** цей файл не підхоплює. Додай той самий URL у [cursor.com/agents](https://cursor.com/agents) → MCP:
+Хмарна сесія цей файл не підхоплює. Додай той самий URL як MCP-сервер у налаштуваннях конекторів:
 
 ```json
 {
